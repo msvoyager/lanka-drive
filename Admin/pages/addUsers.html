@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Administrator - LankaDrive</title>
+    <link rel="stylesheet" href="../styles/addUsers.css">
+    <link rel="stylesheet" href="../components/header/header.css">
+
+</head>
+<body>
+
+    <header>
+    <div class="logo">
+        <span>LankaDrive</span>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#" class="current_page">Add-users</a></li>
+            <li><a href="addVehical.html">Add-vehicals</a></li>
+            <li><a href="edit-deleteVehical.html">edit-Vehical</a></li>
+            <li><a href="seeCustomers.html">see-cus.</a></li>
+            <li><a href="seeRentals.html">see-rental.</a></li>
+            <li><a href="seeVehicals.html">see-vehical.</a></li>
+        </ul>
+    </nav>
+    <button type="button" onclick="window.location.href='../indexAdmin.html'" ><img src="../assets/log-out.svg">  Log out</button>
+    </header>
+
+    <main class="signin-container">
+        <div class="signin-card">
+            
+            <h1>Add New Admin</h1>
+            <p class="subtitle">Create a new administrator account with secure credentials to access the management dashboard.</p>
+
+            <form id="addAdminForm">
+                <div class="input-group">
+                    <label for="newAdminUsername">ADMIN USERNAME</label>
+                    <input type="text" id="newAdminUsername" placeholder="Enter admin username" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="newAdminPassword">PASSWORD</label>
+                    <input type="password" id="newAdminPassword" placeholder="••••••••••••" required>
+                </div>
+
+                <button type="submit" class="btn-submit">Register New Admin →</button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Add Admin Controller Script -->
+    <script src="../controls/addUsers.js"></script>
+</body>
+</html>
